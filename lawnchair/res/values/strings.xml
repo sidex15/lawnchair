@@ -886,4 +886,5 @@
     <string name="grant_requested_permissions">Grant permissions</string>
     <string name="permissions_needed">Permissions needed</string>
     <string name="grant_requested_permissions_tap">Tap to grant permissions</string>
+    <string name="title_activity_all_apps_launcher_extension">AllAppsLauncherExtension</string>
 </resources>
